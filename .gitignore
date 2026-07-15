@@ -1,0 +1,24 @@
+# Python virtual environments
+.venv/
+venv/
+ENV/
+
+# Python cache and compilation files
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.pytest_cache/
+
+# User-specific configuration
+.env
+.vscode/
+.idea/
+
+# OS-specific files
+.DS_Store
+Thumbs.db
+
+# Dynamic static output files (Keep the folder structure, but ignore the generated files)
+backend/app/static/output/*
+!backend/app/static/output/.gitkeep
